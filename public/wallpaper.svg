@@ -1,0 +1,265 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1103" width="1600" height="1103" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Upper-right / base obsidian canvas -->
+    <linearGradient id="bg-base" gradientUnits="userSpaceOnUse" x1="200" y1="0" x2="1600" y2="280">
+      <stop offset="0%" stop-color="#12121c" />
+      <stop offset="55%" stop-color="#14141f" />
+      <stop offset="85%" stop-color="#1b1c2d" />
+      <stop offset="100%" stop-color="#292a40" />
+    </linearGradient>
+
+    <!-- Valley beneath diagonal spine (sweeping bottom-left to top-right) -->
+    <linearGradient id="valley-fill" gradientUnits="userSpaceOnUse" x1="120" y1="1060" x2="1320" y2="280">
+      <stop offset="0%" stop-color="#232232" />
+      <stop offset="32%" stop-color="#1b1f33" />
+      <stop offset="68%" stop-color="#131627" />
+      <stop offset="100%" stop-color="#0e1120" />
+    </linearGradient>
+
+    <!-- Lobe 2: smooth satin shading concentrated along outer curved rim, no center dot -->
+    <linearGradient id="lobe2-fill" gradientUnits="userSpaceOnUse" x1="420" y1="60" x2="1150" y2="380">
+      <stop offset="0%" stop-color="#13131e" />
+      <stop offset="38%" stop-color="#1c1c2c" />
+      <stop offset="72%" stop-color="#292942" />
+      <stop offset="92%" stop-color="#363759" />
+      <stop offset="100%" stop-color="#3f4066" />
+    </linearGradient>
+
+    <!-- Lobe 1: velvety dark indigo fading smoothly toward its outer rim -->
+    <linearGradient id="lobe1-fill" gradientUnits="userSpaceOnUse" x1="60" y1="80" x2="575" y2="340">
+      <stop offset="0%" stop-color="#191827" />
+      <stop offset="48%" stop-color="#222134" />
+      <stop offset="82%" stop-color="#2c2b46" />
+      <stop offset="100%" stop-color="#373659" />
+    </linearGradient>
+
+    <!-- Fold 3 (middle-right ribbon) -->
+    <linearGradient id="fold3-fill" gradientUnits="userSpaceOnUse" x1="560" y1="860" x2="1400" y2="590">
+      <stop offset="0%" stop-color="#0d0e18" />
+      <stop offset="28%" stop-color="#141627" />
+      <stop offset="66%" stop-color="#22263f" />
+      <stop offset="100%" stop-color="#343c5b" />
+    </linearGradient>
+
+    <!-- Fold 4 (outermost right ribbon) -->
+    <linearGradient id="fold4-fill" gradientUnits="userSpaceOnUse" x1="1080" y1="920" x2="1600" y2="480">
+      <stop offset="0%" stop-color="#161928" />
+      <stop offset="30%" stop-color="#252c44" />
+      <stop offset="70%" stop-color="#384262" />
+      <stop offset="100%" stop-color="#485378" />
+    </linearGradient>
+
+    <!-- Broad satin ambient sheen along the right edge -->
+    <radialGradient id="br-sheen" gradientUnits="userSpaceOnUse" cx="1640" cy="540" r="680">
+      <stop offset="0%" stop-color="#536089" stop-opacity="0.65" />
+      <stop offset="48%" stop-color="#384264" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#1a1d2d" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Specular Rim Gradients -->
+    <linearGradient id="rim-lobe1" gradientUnits="userSpaceOnUse" x1="384" y1="0" x2="0" y2="938">
+      <stop offset="0%" stop-color="#3a3961" />
+      <stop offset="22%" stop-color="#7c7ab5" />
+      <stop offset="52%" stop-color="#8b8ac2" />
+      <stop offset="82%" stop-color="#5e5f8a" />
+      <stop offset="100%" stop-color="#333550" />
+    </linearGradient>
+
+    <linearGradient id="rim-lobe2" gradientUnits="userSpaceOnUse" x1="932" y1="0" x2="880" y2="435">
+      <stop offset="0%" stop-color="#3a3a5d" />
+      <stop offset="24%" stop-color="#7f80b6" />
+      <stop offset="62%" stop-color="#a8aae0" />
+      <stop offset="100%" stop-color="#a5a8de" />
+    </linearGradient>
+
+    <linearGradient id="rim-spine" gradientUnits="userSpaceOnUse" x1="0" y1="985" x2="1600" y2="45">
+      <stop offset="0%" stop-color="#3d405c" />
+      <stop offset="16%" stop-color="#8487b8" />
+      <stop offset="42%" stop-color="#a5a8db" />
+      <stop offset="72%" stop-color="#b4b6e6" />
+      <stop offset="92%" stop-color="#8b90c2" />
+      <stop offset="100%" stop-color="#59608c" />
+    </linearGradient>
+
+    <linearGradient id="rim-fold3" gradientUnits="userSpaceOnUse" x1="1600" y1="70" x2="472" y2="1103">
+      <stop offset="0%" stop-color="#5c6491" />
+      <stop offset="26%" stop-color="#a0a6d8" />
+      <stop offset="56%" stop-color="#8990bc" />
+      <stop offset="82%" stop-color="#555b7c" />
+      <stop offset="100%" stop-color="#33374e" />
+    </linearGradient>
+
+    <linearGradient id="rim-fold4" gradientUnits="userSpaceOnUse" x1="1600" y1="120" x2="1072" y2="1103">
+      <stop offset="0%" stop-color="#68709e" />
+      <stop offset="32%" stop-color="#868dbf" />
+      <stop offset="68%" stop-color="#555d80" />
+      <stop offset="100%" stop-color="#31354b" />
+    </linearGradient>
+
+    <filter id="soft-glow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="4.5" />
+    </filter>
+    <filter id="drop-shadow-fold" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="22" />
+    </filter>
+    <filter id="subtle-grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="2" seed="11" result="noise" />
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray" />
+      <feComponentTransfer in="gray" result="alphaNoise">
+        <feFuncA type="linear" slope="0.024" />
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <!-- 1. Base Upper-Right Canvas -->
+  <rect width="1600" height="1103" fill="url(#bg-base)" />
+
+  <!-- 2. Valley Surface Beneath the Diagonal Spine -->
+  <path
+    d="M -10,985 C 120,842 365,672 616,552 C 745,490 890,430 1055,356 C 1295,248 1485,168 1612,35 L 1612,1115 L -10,1115 Z"
+    fill="url(#valley-fill)"
+  />
+
+  <!-- 3. Fold 3 (Middle-Right Ribbon) -->
+  <path
+    d="M 1612,62 C 1548,188 1412,316 1131,441 C 920,536 740,668 621,772 C 522,860 476,970 472,1115 L 1612,1115 Z"
+    fill="url(#fold3-fill)"
+  />
+  <path
+    d="M 1612,62 C 1548,188 1412,316 1131,441 C 920,536 740,668 621,772 C 522,860 476,970 472,1115"
+    fill="none"
+    stroke="#070811"
+    stroke-width="28"
+    opacity="0.60"
+    filter="url(#drop-shadow-fold)"
+  />
+  <path
+    d="M 1612,62 C 1548,188 1412,316 1131,441 C 920,536 740,668 621,772 C 522,860 476,970 472,1115"
+    fill="none"
+    stroke="url(#rim-fold3)"
+    stroke-width="6.5"
+    opacity="0.28"
+    filter="url(#soft-glow)"
+  />
+  <path
+    d="M 1612,62 C 1548,188 1412,316 1131,441 C 920,536 740,668 621,772 C 522,860 476,970 472,1115"
+    fill="none"
+    stroke="url(#rim-fold3)"
+    stroke-width="2.5"
+  />
+
+  <!-- 4. Fold 4 (Outermost Right Ribbon) -->
+  <path
+    d="M 1612,115 C 1556,245 1455,368 1378,441 C 1272,542 1188,672 1139,772 C 1096,860 1075,970 1072,1115 L 1612,1115 Z"
+    fill="url(#fold4-fill)"
+  />
+  <path
+    d="M 1612,115 C 1556,245 1455,368 1378,441 C 1272,542 1188,672 1139,772 C 1096,860 1075,970 1072,1115 L 1612,1115 Z"
+    fill="url(#br-sheen)"
+  />
+  <path
+    d="M 1612,115 C 1556,245 1455,368 1378,441 C 1272,542 1188,672 1139,772 C 1096,860 1075,970 1072,1115"
+    fill="none"
+    stroke="#070912"
+    stroke-width="24"
+    opacity="0.54"
+    filter="url(#drop-shadow-fold)"
+  />
+  <path
+    d="M 1612,115 C 1556,245 1455,368 1378,441 C 1272,542 1188,672 1139,772 C 1096,860 1075,970 1072,1115"
+    fill="none"
+    stroke="url(#rim-fold4)"
+    stroke-width="5.5"
+    opacity="0.24"
+    filter="url(#soft-glow)"
+  />
+  <path
+    d="M 1612,115 C 1556,245 1455,368 1378,441 C 1272,542 1188,672 1139,772 C 1096,860 1075,970 1072,1115"
+    fill="none"
+    stroke="url(#rim-fold4)"
+    stroke-width="2.1"
+  />
+
+  <!-- 5. Upper-Mid Lobe (curves from top-center and tangentially merges into the Hero Spine) -->
+  <path
+    d="M -10,-12 L 932,-12 C 1085,55 1172,135 1160,224 C 1148,308 1018,378 880,435 C 625,540 245,738 -10,985 Z"
+    fill="url(#lobe2-fill)"
+  />
+  <path
+    d="M 932,-12 C 1085,55 1172,135 1160,224 C 1148,308 1018,378 880,435"
+    fill="none"
+    stroke="#080912"
+    stroke-width="26"
+    opacity="0.48"
+    filter="url(#drop-shadow-fold)"
+  />
+  <path
+    d="M 932,-12 C 1085,55 1172,135 1160,224 C 1148,308 1018,378 880,435"
+    fill="none"
+    stroke="url(#rim-lobe2)"
+    stroke-width="6.5"
+    opacity="0.30"
+    filter="url(#soft-glow)"
+  />
+  <path
+    d="M 932,-12 C 1085,55 1172,135 1160,224 C 1148,308 1018,378 880,435"
+    fill="none"
+    stroke="url(#rim-lobe2)"
+    stroke-width="2.9"
+  />
+
+  <!-- 6. Top-Left Lobe (sits cleanly over Lobe 2) -->
+  <path
+    d="M 384,-12 C 510,48 572,132 565,220 C 556,330 436,448 299,552 C 174,648 70,762 -10,938"
+    fill="none"
+    stroke="#070710"
+    stroke-width="34"
+    opacity="0.54"
+    filter="url(#drop-shadow-fold)"
+  />
+  <path
+    d="M -10,-12 L 384,-12 C 510,48 572,132 565,220 C 556,330 436,448 299,552 C 174,648 70,762 -10,938 Z"
+    fill="url(#lobe1-fill)"
+  />
+  <path
+    d="M 384,-12 C 510,48 572,132 565,220 C 556,330 436,448 299,552 C 174,648 70,762 -10,938"
+    fill="none"
+    stroke="url(#rim-lobe1)"
+    stroke-width="6.5"
+    opacity="0.30"
+    filter="url(#soft-glow)"
+  />
+  <path
+    d="M 384,-12 C 510,48 572,132 565,220 C 556,330 436,448 299,552 C 174,648 70,762 -10,938"
+    fill="none"
+    stroke="url(#rim-lobe1)"
+    stroke-width="2.6"
+  />
+
+  <!-- 7. Hero Continuous Diagonal Spine (sweeps seamlessly from bottom-left to top-right) -->
+  <path
+    d="M -10,985 C 118,842 365,672 616,552 C 745,490 890,430 1055,356 C 1295,248 1485,168 1612,35"
+    fill="none"
+    stroke="#060711"
+    stroke-width="24"
+    opacity="0.50"
+    filter="url(#drop-shadow-fold)"
+  />
+  <path
+    d="M -10,985 C 118,842 365,672 616,552 C 745,490 890,430 1055,356 C 1295,248 1485,168 1612,35"
+    fill="none"
+    stroke="url(#rim-spine)"
+    stroke-width="7.5"
+    opacity="0.34"
+    filter="url(#soft-glow)"
+  />
+  <path
+    d="M -10,985 C 118,842 365,672 616,552 C 745,490 890,430 1055,356 C 1295,248 1485,168 1612,35"
+    fill="none"
+    stroke="url(#rim-spine)"
+    stroke-width="3.2"
+  />
+
+  <!-- 8. Silky anodized micro-grain -->
+  <rect width="1600" height="1103" filter="url(#subtle-grain)" opacity="0.68" />
+</svg>
