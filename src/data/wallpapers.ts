@@ -67,8 +67,8 @@ export const WALLPAPERS: WallpaperPreset[] = [
       'radial-gradient(circle at 20% 20%, rgba(164, 212, 255, 0.9) 0%, transparent 48%), radial-gradient(circle at 82% 28%, rgba(212, 194, 255, 0.8) 0%, transparent 46%), radial-gradient(circle at 50% 88%, rgba(255, 216, 198, 0.85) 0%, transparent 50%), linear-gradient(145deg, #dbe8f8 0%, #e7e5f7 52%, #f4ebe8 100%)',
     darkBackground:
       'radial-gradient(circle at 22% 22%, rgba(64, 118, 194, 0.45) 0%, transparent 48%), radial-gradient(circle at 80% 30%, rgba(102, 82, 176, 0.42) 0%, transparent 46%), linear-gradient(145deg, #0d131c 0%, #151926 52%, #1c1b24 100%)',
-    lightGlassTint: 'rgba(255, 255, 255, 0.64)',
-    darkGlassTint: 'rgba(24, 27, 36, 0.72)',
+    lightGlassTint: 'rgba(255, 255, 255, 0.44)',
+    darkGlassTint: 'rgba(24, 27, 36, 0.66)',
     previewGradient: 'linear-gradient(145deg, #b8d8f8 0%, #dfd7f7 55%, #f5dfd5 100%)',
     accentSuggestion: 'graphite',
     orbColors: ['rgba(130, 190, 255, 0.35)', 'rgba(180, 160, 255, 0.3)', 'rgba(255, 196, 170, 0.3)'],
