@@ -56,3 +56,4 @@ lerna-debug.log*
 .LSOverride
 Thumbs.db
 plan.txt
+.vercel
