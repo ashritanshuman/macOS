@@ -200,7 +200,7 @@ If you find a bug or have an improvement in mind:
 
 **Ashrit Anshuman**
 
-- Portfolio: [ashritai.vercel.app](https://ashritai.vercel.app/)
+- Portfolio: [ashritai.vercel.app](https://ashritdev.cv/)
 - GitHub: [@ashritanshuman](https://github.com/ashritanshuman)
 - LinkedIn: [Add LinkedIn Profile]
 
